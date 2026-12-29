@@ -1,0 +1,11 @@
+local.properties
+.gradle/
+build/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.pem
+.idea/
+.vibelab/
+*.log

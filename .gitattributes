@@ -1,0 +1,5 @@
+/tuanjieLibrary/src/main/assets/** -text
+*.aar binary
+*.jar binary
+*.so binary
+*.png binary
